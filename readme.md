@@ -27,7 +27,8 @@ Página de monitoramento dos portais institucionais da Prefeitura de Aracruz, pu
 | Processo Eletrônico: Cidadão | https://aracruz.prefeiturasempapel.com.br/portal/login.aspx |
 | Webmail | http://webmail.aracruz.es.gov.br/ |
 | SIGSS — Sistema Saúde | http://c3112prd.cloudmv.com.br/sigss/login |
-| Sistema de Gestão Escolar | http://sge.pma.es.gov.br:8090/sge/ |
+| Sistema de Gestão Escolar | http://sge.pma.es.gov.br/sge/ |
+| Portal do Aluno | http://sge.pma.es.gov.br/portal_do_aluno/ |
 | SMARAM — Suprimentos | http://suprimentos.pma.es.gov.br:91/pma/ |
 | SMARAM — Fundo Municipal de Saúde | http://suprimentos.pma.es.gov.br:91/fmsa/ |
 | SMARAM — Ipasma | http://suprimentos.pma.es.gov.br:91/ipasma/ |
